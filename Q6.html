@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+        Name: <input type="text" id="name" ><br>
+        Weight: <input type="number" id="weight">
+        <br>
+        Quantity: <input type="number" id="quant">
+        <br>
+        <br>
+        <button type="submit" id="b1">Submit</button>
+    </form>
+</body>
+</html>
+
+<script>
+    const b1 = document.getElementById("b1")
+    
+    b1.addEventListener('click',()=>{
+        const name = document.getElementById("name").value
+        const weight = document.getElementById("weight").value
+        const quant = document.getElementById("quant").value
+        if (!name || (weight < 0)) {
+             alert("Enter name or please make sure weight cannot be negative.")
+        }
+        const user = {
+            name, email, pass
+        }
+        localStorage.setItem("data", JSON.stringify(user))
+    })
+</script>
